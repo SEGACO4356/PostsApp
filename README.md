@@ -24,8 +24,7 @@ La aplicación permite:
 
 \`\`\`bash
 # Clonar el repositorio
-git clone <url-del-repo>
-cd clicohproject
+git clone https://github.com/SEGACO4356/PostsApp 
 
 # Instalar dependencias
 npm install
